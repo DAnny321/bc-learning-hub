@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T13:17:17.756Z",
+  "syncedAt": "2026-12-07T12:59:23.084Z",
   "modules": [
     {
       "uid": "learn-dynamics.get-started-shopify-dynamics-365-business-central",
@@ -328,6 +328,19 @@
       "roles": [
         "functional-consultant",
         "business-user"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.build-copilot-capability-using-al",
+      "title": "Creare una funzionalità di Copilot in Business Central usando AL",
+      "type": "module",
+      "url": "https://learn.microsoft.com/it-it/training/modules/build-copilot-capability-using-al/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 177,
+      "levels": [
+        "advanced"
+      ],
+      "roles": [
+        "developer"
       ]
     },
     {
@@ -1081,6 +1094,19 @@
       ]
     },
     {
+      "uid": "learn-dynamics.build-extend-reports",
+      "title": "Creare ed estendere i report in Business Central",
+      "type": "module",
+      "url": "https://learn.microsoft.com/it-it/training/modules/build-extend-reports/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 59,
+      "levels": [
+        "advanced"
+      ],
+      "roles": [
+        "developer"
+      ]
+    },
+    {
       "uid": "learn-dynamics.move-items",
       "title": "Spostamento degli articoli in Dynamics 365 Business Central",
       "type": "module",
@@ -1221,6 +1247,19 @@
       ]
     },
     {
+      "uid": "learn-dynamics.develop-codeunits",
+      "title": "Sviluppare codeunit in Business Central",
+      "type": "module",
+      "url": "https://learn.microsoft.com/it-it/training/modules/develop-codeunits/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 59,
+      "levels": [
+        "advanced"
+      ],
+      "roles": [
+        "developer"
+      ]
+    },
+    {
       "uid": "learn-dynamics.document-dynamics-365-solution-customer",
       "title": "Documentazione della soluzione Dynamics 365 per il cliente",
       "type": "module",
@@ -1249,6 +1288,19 @@
       "roles": [
         "business-user",
         "functional-consultant"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.create-manage-entitlement",
+      "title": "Creare e gestire oggetti entitlement e set di autorizzazioni in Business Central",
+      "type": "module",
+      "url": "https://learn.microsoft.com/it-it/training/modules/create-manage-entitlement/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 54,
+      "levels": [
+        "advanced"
+      ],
+      "roles": [
+        "developer"
       ]
     },
     {
@@ -2530,6 +2582,19 @@
       "roles": [
         "functional-consultant",
         "business-user"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.implement-semiautomated-tests",
+      "title": "Implementare test semiautomatici per Business Central",
+      "type": "module",
+      "url": "https://learn.microsoft.com/it-it/training/modules/implement-semiautomated-tests/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 99,
+      "levels": [
+        "advanced"
+      ],
+      "roles": [
+        "developer"
       ]
     },
     {
@@ -4408,6 +4473,24 @@
       ]
     },
     {
+      "uid": "learn-dynamics.develop-user-experiences-and-logic",
+      "title": "Sviluppare esperienze utente e logica usando Application Language",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/develop-user-experiences-and-logic/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 184,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn.wwl.customize-business-central-ui-implement-onboarding",
+        "learn.wwl.implement-essential-business-central-development-standards",
+        "learn.wwl.extend-business-central-using-al"
+      ]
+    },
+    {
       "uid": "learn-dynamics.set-up-warehouse-management",
       "title": "Configurazione della gestione magazzino in Microsoft Dynamics 365 Business Central",
       "type": "learningPath",
@@ -4615,6 +4698,43 @@
       ]
     },
     {
+      "uid": "learn-dynamics.test-and-monitor-al-code",
+      "title": "Testare e monitorare il codice Application Language",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/test-and-monitor-al-code/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 175,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn-dynamics.implement-semiautomated-tests",
+        "learn-dynamics.manage-analyze-telemetry"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.develop-objects-by-using-al",
+      "title": "Sviluppare oggetti usando Application Language",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/develop-objects-by-using-al/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 281,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn-dynamics.build-extend-business-central-tables-pages",
+        "learn-dynamics.build-extend-reports",
+        "learn-dynamics.develop-codeunits",
+        "learn-dynamics.create-manage-entitlement",
+        "learn-dynamics.create-manage-queries"
+      ]
+    },
+    {
       "uid": "learn-dynamics.sell-items-services-dynamics-365-business-central",
       "title": "Vendita di articoli e servizi in Microsoft archiviazione su disco",
       "type": "learningPath",
@@ -4697,6 +4817,23 @@
       ]
     },
     {
+      "uid": "learn-dynamics.design-business-central-solutions",
+      "title": "Progettare soluzioni Business Central",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/design-business-central-solutions/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 106,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn-dynamics.assess-business-central-architecture",
+        "learn-dynamics.analyze-business-central-apps"
+      ]
+    },
+    {
       "uid": "learn-dynamics.use-serial-lot-numbers",
       "title": "Uso dei numeri di serie e di lotto in Microsoft Dynamics 365 Business Central",
       "type": "learningPath",
@@ -4751,6 +4888,23 @@
       "modules": [
         "learn-dynamics.create-items",
         "learn-dynamics.adjust-inventory"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.install-develop-deploy-business-central",
+      "title": "Installare, sviluppare e distribuire per Business Central",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/install-develop-deploy-business-central/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 127,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn-dynamics.configure-manage-business-central-development-environment",
+        "learn-dynamics.create-debug-deploy-business-central-extension"
       ]
     },
     {
