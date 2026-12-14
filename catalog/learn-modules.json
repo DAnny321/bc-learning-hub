@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T12:59:23.084Z",
+  "syncedAt": "2026-12-14T18:54:30.827Z",
   "modules": [
     {
       "uid": "learn-dynamics.get-started-shopify-dynamics-365-business-central",
@@ -1641,10 +1641,10 @@
     },
     {
       "uid": "learn-dynamics.create-sales-documents-dynamics-365-business-central",
-      "title": "Creazione dei documenti di vendita in Dynamics 365 Business Central",
+      "title": "Creazione dei documenti di vendita in archiviazione su disco",
       "type": "module",
       "url": "https://learn.microsoft.com/it-it/training/modules/create-sales-documents-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 113,
+      "durationMinutes": 126,
       "levels": [
         "intermediate"
       ],
@@ -2863,10 +2863,10 @@
     },
     {
       "uid": "learn-dynamics.trade-master-data-dynamics-365-business-central",
-      "title": "Uso dei dati master Commercio in Microsoft Dynamics 365 Business Central",
+      "title": "Utilizzare i dati master del commercio in Microsoft archiviazione su disco",
       "type": "module",
       "url": "https://learn.microsoft.com/it-it/training/modules/trade-master-data-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 122,
+      "durationMinutes": 130,
       "levels": [
         "intermediate"
       ],
@@ -3670,7 +3670,7 @@
     },
     {
       "uid": "learn-dynamics.use-azure-functions",
-      "title": "Uso di Funzioni di Azure con Dynamics 365 Business Central",
+      "title": "Uso di Funzioni di Azure con archiviazione su disco",
       "type": "module",
       "url": "https://learn.microsoft.com/it-it/training/modules/use-azure-functions/?WT.mc_id=api_CatalogApi",
       "durationMinutes": 25,
@@ -3711,7 +3711,7 @@
     },
     {
       "uid": "learn-dynamics.use-document-standards-business-central",
-      "title": "Uso degli standard dei documenti in Dynamics 365 Business Central",
+      "title": "Uso degli standard dei documenti in archiviazione su disco",
       "type": "module",
       "url": "https://learn.microsoft.com/it-it/training/modules/use-document-standards-business-central/?WT.mc_id=api_CatalogApi",
       "durationMinutes": 57,
@@ -4227,7 +4227,7 @@
       "title": "Gestire le vendite e gli acquisti in Business Central",
       "type": "learningPath",
       "url": "https://learn.microsoft.com/it-it/training/paths/process-sales-purchasing-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 724,
+      "durationMinutes": 737,
       "levels": [
         "intermediate"
       ],
@@ -4296,7 +4296,7 @@
       "title": "Introduzione a Commercio in Microsoft Dynamics 365 Business Central",
       "type": "learningPath",
       "url": "https://learn.microsoft.com/it-it/training/paths/trade-get-started-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 170,
+      "durationMinutes": 178,
       "levels": [
         "intermediate"
       ],
@@ -4739,7 +4739,7 @@
       "title": "Vendita di articoli e servizi in Microsoft archiviazione su disco",
       "type": "learningPath",
       "url": "https://learn.microsoft.com/it-it/training/paths/sell-items-services-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 364,
+      "durationMinutes": 377,
       "levels": [
         "intermediate"
       ],
@@ -4793,6 +4793,24 @@
         "learn-dynamics.write-down-appreciate-fixed-assets",
         "learn-dynamics.index-fixed-assets",
         "learn-dynamics.budget-fixed-assets"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.integrate-business-central-with-other-applications",
+      "title": "Integrare Business Central con altre applicazioni",
+      "type": "learningPath",
+      "url": "https://learn.microsoft.com/it-it/training/paths/integrate-business-central-with-other-applications/?WT.mc_id=api_CatalogApi",
+      "durationMinutes": 320,
+      "levels": [
+        "intermediate"
+      ],
+      "roles": [
+        "developer"
+      ],
+      "modules": [
+        "learn-dynamics.access-external-rest-services",
+        "learn-dynamics.business-central.implement-application-programming-interfaces",
+        "learn-dynamics.build-copilot-capability-using-al"
       ]
     },
     {
@@ -4977,7 +4995,7 @@
       "title": "Configurare le vendite e gli acquisti in Business Central",
       "type": "learningPath",
       "url": "https://learn.microsoft.com/it-it/training/paths/configure-sales-purchasing-business-central/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 356,
+      "durationMinutes": 364,
       "levels": [
         "intermediate"
       ],
@@ -5330,7 +5348,7 @@
       "title": "Configurare le vendite e gli acquisti in Microsoft archiviazione su disco",
       "type": "learningPath",
       "url": "https://learn.microsoft.com/it-it/training/paths/configure-sales-purchasing/?WT.mc_id=api_CatalogApi",
-      "durationMinutes": 603,
+      "durationMinutes": 616,
       "levels": [
         "beginner"
       ],
